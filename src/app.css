@@ -1,0 +1,207 @@
+@import "tailwindcss";
+@import "@ionic/core/css/ionic.bundle.css";
+
+/* @import "tailwindcss"; */
+
+@theme {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@theme {
+  /* BRAND */
+  --color-brand: #c04900;
+  --color-brand-dark: #a43100;
+  --color-brand-light: #f97836;
+  --color-brand-subtle: rgb(192 73 0 / 0.1);
+  --color-brand-foreground: #ffffff;
+
+  /* ACCENT */
+  --color-accent: #efd6ac;
+  --color-accent-dark: #e4bb74;
+  --color-accent-light: #f7ebd6;
+  --color-accent-subtle: rgb(239 214 172 / 0.1);
+  --color-accent-foreground: #18181b;
+
+  /* NEUTRAL */
+  --color-neutral-50: #fafafa;
+  --color-neutral-100: #dcdcdc;
+  --color-neutral-200: #bfbfbf;
+  --color-neutral-300: #a2a2a2;
+  --color-neutral-400: #868687;
+  --color-neutral-500: #6c6c6c;
+  --color-neutral-600: #525253;
+  --color-neutral-700: #3a3a3b;
+  --color-neutral-800: #232324;
+  --color-neutral-900: #0c0c0d;
+
+  /* TEXT */
+  --color-text-heading: #0c0c0d;
+  --color-text-body: #3a3a3b;
+  --color-text-muted: #6c6c6c;
+  --color-text-inverse: #ffffff;
+  --color-text-link: #c04900;
+
+  /* BACKGROUND */
+  --color-bg-page: #fafafa;
+  --color-bg-surface: #ffffff;
+  --color-bg-elevated: #fcfcff;
+  --color-bg-sunken: #dcdcdc;
+
+  /* BORDER */
+  --color-border: #bfbfbf;
+  --color-border-strong: #a2a2a2;
+  --color-border-subtle: #dcdcdc;
+  --color-border-focus: #c04900;
+
+  /* STATUS */
+  --color-success: #10b981;
+  --color-success-light: #d1fae5;
+  --color-warning: #f59e0b;
+  --color-warning-light: #fef3c7;
+  --color-error: #ef4444;
+  --color-error-light: #fee2e2;
+  --color-info: #3b82f6;
+  --color-info-light: #dbeafe;
+
+  /* GRADIENTS */
+  --gradient-brand: linear-gradient(135deg, #a43100 0%, #efd6ac 100%);
+  --gradient-accent: linear-gradient(135deg, #efd6ac 0%, #ffffde 100%);
+  --gradient-hero: linear-gradient(
+    135deg,
+    #a43100 0%,
+    #c04900 50%,
+    #efd6ac 100%
+  );
+  --gradient-surface: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+  --gradient-card: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
+
+  /* SHADOWS */
+  --shadow-sm: 0 1px 3px rgb(33 24 18 / 0.1);
+  --shadow-md: 0 8px 24px rgb(33 24 18 / 0.1);
+  --shadow-lg: 0 20px 48px rgb(33 24 18 / 0.1);
+  --shadow-xl:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --shadow-brand: 0 0 20px rgb(192 73 0 / 0.2);
+
+  /* RADIUS */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-full: 9999px;
+
+  /* COMPONENT TOKENS (Semantic Aliases) */
+  --color-button-primary: var(--color-brand);
+  --color-button-primary-hover: var(--color-brand-dark);
+  --color-button-primary-text: var(--color-brand-foreground);
+  --color-card-bg: var(--color-bg-surface);
+  --color-card-border: var(--color-border-subtle);
+  --color-input-bg: var(--color-bg-sunken);
+  --color-input-border: var(--color-border);
+  --color-input-focus: var(--color-border-focus);
+
+  /* LAYOUT TOKENS */
+  --container-width: 1280px;
+  --section-padding: 80px;
+  --card-padding: 24px;
+}
+
+/* Remove below code if you did not set the dark mode in your project */
+
+@variant dark {
+  @theme {
+    /* DARK MODE OVERRIDES */
+    --color-brand: #d75c19;
+    --color-brand-dark: #c04900;
+    --color-brand-light: #ee6f2c;
+    --color-brand-subtle: rgb(215 92 25 / 0.2);
+    --color-brand-foreground: #18181b;
+    --color-accent: #ffe5bb;
+    --color-accent-dark: #efd6ac;
+    --color-accent-light: #fffacf;
+    --color-accent-subtle: rgb(255 229 187 / 0.2);
+    --color-accent-foreground: #18181b;
+    --color-text-heading: #f3f2f2;
+    --color-text-body: #d6d5d5;
+    --color-text-muted: #9e9d9d;
+    --color-text-link: #ee6f2c;
+    --color-bg-page: #0d0d0c;
+    --color-bg-surface: #1a1a19;
+    --color-bg-elevated: #242424;
+    --color-bg-sunken: #000000;
+    --color-border: #393939;
+    --color-border-strong: #515050;
+    --color-border-subtle: #232323;
+    --color-border-focus: #d75c19;
+    --color-neutral-50: #0d0d0c;
+    --color-neutral-100: #232323;
+    --color-neutral-200: #393939;
+    --color-neutral-300: #515050;
+    --color-neutral-400: #6a6969;
+    --color-neutral-500: #838382;
+    --color-neutral-600: #9e9d9d;
+    --color-neutral-700: #bab9b9;
+    --color-neutral-800: #d6d5d5;
+    --color-neutral-900: #f3f2f2;
+    --shadow-brand: 0 0 20px rgb(215 92 25 / 0.35);
+    --color-card-bg: var(--color-bg-surface);
+    --color-input-bg: var(--color-bg-sunken);
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background-color: var(--color-bg-page);
+    color: var(--color-text-body);
+    font-family: var(--font-sans);
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-text-heading);
+    font-weight: 700;
+  }
+  a {
+    color: var(--color-text-link);
+  }
+}
+
+/* Custom utilities */
+@layer utilities {
+  .bg-brand {
+    background-color: var(--color-brand);
+  }
+  .text-brand {
+    color: var(--color-brand);
+  }
+  .bg-accent {
+    background-color: var(--color-accent);
+  }
+  .text-accent {
+    color: var(--color-accent);
+  }
+  .bg-surface {
+    background-color: var(--color-bg-surface);
+  }
+  .bg-elevated {
+    background-color: var(--color-bg-elevated);
+  }
+  .bg-sunken {
+    background-color: var(--color-bg-sunken);
+  }
+  .shadow-brand {
+    box-shadow: var(--shadow-brand);
+  }
+}
